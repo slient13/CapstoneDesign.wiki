@@ -19,4 +19,4 @@
 
 캐릭터스탯창은 필요한거에 따라 추가될예정
 
-설명추가중
+![](https://media.discordapp.net/attachments/818760003406135329/833295559150010378/c225def3de58b485.png?width=605&height=630)
