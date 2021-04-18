@@ -1,5 +1,5 @@
 ![](https://media.discordapp.net/attachments/818760003406135329/833283372728975370/9396636734250d8b.png?width=527&height=630)
-
+![](https://media.discordapp.net/attachments/818760003406135329/833295559150010378/c225def3de58b485.png?width=605&height=630)
 
 
 ![](https://media.discordapp.net/attachments/818760003406135329/828862983953711114/9915e36226e48e6d.png?width=970&height=630)
@@ -19,4 +19,3 @@
 
 캐릭터스탯창은 필요한거에 따라 추가될예정
 
-![](https://media.discordapp.net/attachments/818760003406135329/833295559150010378/c225def3de58b485.png?width=605&height=630)
