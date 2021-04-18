@@ -1,6 +1,6 @@
-![](https://media.discordapp.net/attachments/818760003406135329/831433110339059732/2.png?width=970&height=630)
+![](https://media.discordapp.net/attachments/818760003406135329/833283372728975370/9396636734250d8b.png?width=527&height=630)
 
-상단쪽 버튼들은 알파벳이나(예:캐릭터(p),인벤토리(i)나 사람얼굴,가방 같은걸 넣을예정
+
 
 ![](https://media.discordapp.net/attachments/818760003406135329/828862983953711114/9915e36226e48e6d.png?width=970&height=630)
 
