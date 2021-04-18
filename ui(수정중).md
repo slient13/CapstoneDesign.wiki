@@ -1,12 +1,9 @@
 ![](https://media.discordapp.net/attachments/818760003406135329/833283372728975370/9396636734250d8b.png?width=527&height=630)
 ![](https://media.discordapp.net/attachments/818760003406135329/833295559150010378/c225def3de58b485.png?width=605&height=630)
 
+![](https://media.discordapp.net/attachments/818760003406135329/833301977462210580/cde2176c519f7ebe.png?width=603&height=630)
 
-![](https://media.discordapp.net/attachments/818760003406135329/828862983953711114/9915e36226e48e6d.png?width=970&height=630)
 
-상점에서 구매할때 해당아이템에 마우스 오른쪽클릭하면 아래쪽칸에 한칸씩 차지하면서 내려감,판매도 마찬가지
-아이템을 구매중에 인벤토리 아이템을 판매하려는 경우 경고창이 나와서 막음(판매중 구매도 막음)
-금액칸에는 현재 판매중인 아이템 가격,구매중인 아이템 가격이 표시됨
 
 ![](https://media.discordapp.net/attachments/818760003406135329/828862985707454484/b22ce39822b32ef1.png?width=970&height=630)
 
